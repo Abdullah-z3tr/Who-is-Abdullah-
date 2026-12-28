@@ -68,10 +68,9 @@
 <p align="center">
 <a href="https://github.com/Abdullah-z3tr/school-videos">
 <picture>
-<source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="images/videos-phone.webp">
-<source media="(prefers-reduced-motion: reduce)" srcset="images/videos.webp">
-<source media="(max-width: 640px)" srcset="images/videos-phone.svg">
-<img src="images/videos.svg" width="100%" alt="لقطة من كل مقطع من الـ18، مصفوفة مثل خرز العدّاد وتنزلق وحدة ورا وحدة">
+<source media="(prefers-reduced-motion: reduce) and (min-width: 641px)" srcset="images/videos.webp">
+<source media="(min-width: 641px)" srcset="images/videos-moving.webp">
+<img src="images/videos-moving-phone.webp" width="100%" alt="لقطة من كل مقطع من الـ18، مصفوفة مثل خرز العدّاد وتنزلق وحدة ورا وحدة">
 </picture>
 </a>
 </p>
