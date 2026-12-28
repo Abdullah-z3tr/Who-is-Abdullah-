@@ -13,7 +13,7 @@
 
 أنا عبدالله خالد الخنبشي. أصمم مواقع تفاعلية ومقاطع موشن جرافيك، وسويت لعبة رعب كاملة من القصة لين النشر. شغوف بالبرمجة، وأحب علوم الحاسب والفيزياء.
 
-- **مقاطع:** 15 مقطع لثانوية الإمام البيهقي، من التوعية الصحية لين المسابقات العلمية.
+- **مقاطع:** 18 مقطع لثانوية الإمام البيهقي، من التوعية الصحية لين المسابقات العلمية.
 - **مواقع:** جدولة، ومكتبة تجمع مقاطع المدرسة في صفحة وحدة.
 - **ألعاب:** «لا تفتح»، لعبة رعب ثلاثية الأبعاد تشتغل من المتصفح.
 
@@ -63,17 +63,24 @@
 
 ### [مقاطع المدرسة](https://github.com/Abdullah-z3tr/school-videos)
 
-15 مقطع توعوي وتعليمي لثانوية الإمام البيهقي، ولكل مقطع صفحة تشرحه مشهد بمشهد.
+18 مقطع توعوي وتعليمي لثانوية الإمام البيهقي، ولكل مقطع صفحة تشرحه مشهد بمشهد.
 
 <p align="center">
-<a href="https://github.com/Abdullah-z3tr/school-videos/blob/main/anti-corruption-day/README.md"><img src="images/videos-1.jpg" width="100%" alt="بداية مقطع مكافحة الفساد: يد تمد فلوس وكف يرفضها، وعبارة لا للفساد"></a><br>
-<a href="https://github.com/Abdullah-z3tr/school-videos/blob/main/integrity/README.md"><img src="images/videos-2.webp" width="50%" alt="مشهد بكسل من مقطع النزاهة: وبالنزاهة يُبنى الوطن"></a><a href="https://github.com/Abdullah-z3tr/school-videos/blob/main/assessment-methods/README.md"><img src="images/videos-3.webp" width="50%" alt="رسمة فصل من مقطع أساليب التقويم: حصة مميزة وكل طالب يتعلّم"></a>
+<a href="https://github.com/Abdullah-z3tr/school-videos">
+<picture>
+<source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="images/videos-phone.webp">
+<source media="(prefers-reduced-motion: reduce)" srcset="images/videos.webp">
+<source media="(max-width: 640px)" srcset="images/videos-phone.svg">
+<img src="images/videos.svg" width="100%" alt="لقطة من كل مقطع من الـ18، مصفوفة مثل خرز العدّاد وتنزلق وحدة ورا وحدة">
+</picture>
+</a>
 </p>
 
-- **توعية ومناسبات:** الدم، والسلامة المرورية، والسكري، ومكافحة الفساد، والنزاهة.
+- **توعية ومناسبات:** الدم، والسلامة المرورية، والسكري، ومكافحة الفساد، والنزاهة، والاختبارات النهائية، وكرتون «كم عظمة؟».
+- **شرح المناهج:** ملخص الأرض والفضاء، «من أول ضوء إلى قلب الأرض».
 - **المعلم والتعليم:** أخلاقيات المهنة، والرخصة المهنية، والتطوير المهني، والتقويم، والتعلّم عبر اللعب.
 - **موهبة:** الموهوبون، وكاوست للرياضيات، وبيبراس.
-- **المكتبة:** موقع يشغّل المقاطع كلها من مكان واحد، ومعه باركودات جاهزة للطباعة.
+- **المكتبة:** موقع يشغّل المقاطع من مكان واحد، ومعه باركودات جاهزة للطباعة.
 - **شغلي فيها:** إعداد المقاطع والمكتبة والباركودات.
 
 **[شاهد المقاطع](https://bayhaqi-library.netlify.app)** · [صفحة كل مقطع](https://github.com/Abdullah-z3tr/school-videos)
