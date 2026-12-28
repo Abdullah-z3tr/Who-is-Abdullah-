@@ -66,13 +66,12 @@
 18 مقطع توعوي وتعليمي لثانوية الإمام البيهقي، ولكل مقطع صفحة تشرحه مشهد بمشهد.
 
 <p align="center">
-<a href="https://github.com/Abdullah-z3tr/school-videos">
-<picture>
-<source media="(prefers-reduced-motion: reduce) and (min-width: 641px)" srcset="images/videos.webp">
-<source media="(min-width: 641px)" srcset="images/videos-moving.webp">
-<img src="images/videos-moving-phone.webp" width="100%" alt="لقطة من كل مقطع من الـ18، مصفوفة مثل خرز العدّاد وتنزلق وحدة ورا وحدة">
-</picture>
-</a>
+<a href="https://github.com/Abdullah-z3tr/school-videos"><img src="images/videos-values.jpg" width="400" alt="قيم وأخلاق: اليوم العالمي لمكافحة الفساد، والنزاهة، وأخلاقيات المهنة"></a>
+<a href="https://github.com/Abdullah-z3tr/school-videos"><img src="images/videos-exams.jpg" width="400" alt="دروس واختبارات: من أول ضوء إلى قلب الأرض، وكم عظمة؟، والاختبارات النهائية"></a>
+<a href="https://github.com/Abdullah-z3tr/school-videos"><img src="images/videos-talent.jpg" width="400" alt="موهبة ومسابقات: مسابقة كاوست للرياضيات، وبيبراس، والموهوبون"></a>
+<a href="https://github.com/Abdullah-z3tr/school-videos"><img src="images/videos-health.jpg" width="400" alt="صحة ولعب: ما هو السكري؟، وتجربة السكري، والتعلّم عبر اللعب"></a>
+<a href="https://github.com/Abdullah-z3tr/school-videos"><img src="images/videos-teacher.jpg" width="400" alt="عالم المعلم: التطوير المهني، والرخصة المهنية، وأساليب التقويم"></a>
+<a href="https://github.com/Abdullah-z3tr/school-videos"><img src="images/videos-life.jpg" width="400" alt="تجارب وسلامة: الدم سائل الحياة، والسلامة المرورية، وتعلّم أذكى"></a>
 </p>
 
 - **توعية ومناسبات:** الدم، والسلامة المرورية، والسكري، ومكافحة الفساد، والنزاهة، والاختبارات النهائية، وكرتون «كم عظمة؟».
