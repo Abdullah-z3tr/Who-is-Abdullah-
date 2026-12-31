@@ -11,11 +11,11 @@
 
 <h2 dir="ltr" align="right">Who is Abdullah?</h2>
 
-أنا عبدالله خالد الخنبشي. 17 سنه. أصمم مواقع تفاعلية ومقاطع موشن جرافيك، وسويت لعبة رعب كاملة من القصة لين النشر. شغوف بالبرمجة، وأحب علوم الحاسب والفيزياء.
+أنا عبدالله خالد الخنبشي. 17 سنه. أصمم مواقع تفاعلية ومقاطع موشن جرافيك، وسويت ثلاث ألعاب كاملة من القصة لين النشر. شغوف بالبرمجة، وأحب علوم الحاسب والفيزياء.
 
 - **مقاطع:** 18 مقطع لثانوية الإمام البيهقي، من التوعية الصحية لين المسابقات العلمية.
 - **مواقع:** جدولة، ومكتبة تجمع مقاطع المدرسة في صفحة وحدة.
-- **ألعاب:** «لا تفتح»، لعبة رعب ثلاثية الأبعاد تشتغل من المتصفح.
+- **ألعاب:** «نصل الملح» قتال بالحبر، و«وجوه مستعارة» و«لا تفتح» رعب ثلاثي الأبعاد. كلها تشتغل من المتصفح.
 
 **كيف أشتغل**
 
@@ -23,9 +23,46 @@
 - **الصوت نص المشهد.** مؤثرات مسجلة، كل وحدة على لحظتها.
 - **كل مشروع له شكله.** ما أعيد انتقال ولا طريقة عرض سويتها قبل.
 
-**أدوات مشاريعي:** JavaScript و Three.js و React و Tailwind CSS و Supabase.
+**أدوات مشاريعي:** JavaScript و Three.js و Blender و React و Tailwind CSS و Supabase.
 
 ## أعمالي
+
+### [نصل الملح](https://github.com/Abdullah-z3tr/Saltblade)
+
+البحر نشف وما بقى إلا الملح، ومن الآبار طلعوا الصُّمّ. ضاري خلع غطا البئر الكبيرة وطرقه لين صار سيف، وراح يدوّر أخوه.
+
+<p align="center">
+<a href="https://github.com/Abdullah-z3tr/Saltblade"><img src="images/saltblade-1.jpg" width="100%" alt="الصفحة الأولى من نصل الملح: ضاري بقبعة القش وسيفه وسط أرض الملح"></a><br>
+<a href="https://github.com/Abdullah-z3tr/Saltblade"><img src="images/saltblade-2.webp" width="50%" alt="الصُّمّ واقفين قدام ضاري: الماشي والزاحف وحامل البئر"></a><a href="https://github.com/Abdullah-z3tr/Saltblade"><img src="images/saltblade-3.webp" width="50%" alt="ضاري يواجه أخوه صخر في قاع البئر"></a><br>
+<a href="https://github.com/Abdullah-z3tr/Saltblade"><img src="images/saltblade-4.webp" width="50%" alt="ضاري يضرب بسيفه بين الأجراس المعلقة"></a><a href="https://github.com/Abdullah-z3tr/Saltblade"><img src="images/saltblade-5.webp" width="50%" alt="من الفيلم: ضاري يجر سيفه وورا ظهره قمر كبير"></a>
+</p>
+
+- **ثلاثة في واحد:** فيلم قصير، ثم الدليل، ثم اللعبة، كلها في لقطة وحدة تمشي مع التمرير.
+- **القتال:** 12 ضربة، وسيف ينفتح على سلسلة، وكل وحش له طريقة تغلبه فيها.
+- **العالم:** ست مناطق و24 معركة، والعشب ينقص والصناديق تنكسر.
+- **النهاية:** ترتفع الكاميرا وتوريك الطريق اللي مشيته كله من فوق.
+- **الرسم:** كل الشخصيات مرسومة بالكود، بـ JavaScript و Three.js وبدون محرك ألعاب.
+
+**[شوف الفيلم والعبها](https://saltblade.vercel.app)** · [تفاصيلها وكودها](https://github.com/Abdullah-z3tr/Saltblade)
+
+### [وجوه مستعارة · Worn Faces](https://github.com/Abdullah-z3tr/worn-faces)
+
+عاصفة غبار حبست المدينة، وطلع معها شي تعلّم يلبس وجوه الناس. يدق بابك زي أي جار، وأنت تقرر: دخيل أو لا؟
+
+<p align="center">
+<a href="https://github.com/Abdullah-z3tr/worn-faces"><img src="images/worn-faces-1.jpg" width="100%" alt="قائمة وجوه مستعارة: عين سحرية تطل على الشارع، وحولها عيون وأسنان"></a><br>
+<a href="https://github.com/Abdullah-z3tr/worn-faces"><img src="images/worn-faces-2.webp" width="50%" alt="نادر، طبيب طوارئ، من العين السحرية وجنبه خيارين للرد"></a><a href="https://github.com/Abdullah-z3tr/worn-faces"><img src="images/worn-faces-3.webp" width="50%" alt="سالم، سواق الخط الليلي، من العين السحرية"></a><br>
+<a href="https://github.com/Abdullah-z3tr/worn-faces"><img src="images/worn-faces-4.webp" width="50%" alt="الصالة وقت المغرب والأخبار شغالة في التلفزيون"></a><a href="https://github.com/Abdullah-z3tr/worn-faces"><img src="images/worn-faces-5.webp" width="50%" alt="غرفة النوم بالليل وشباكها مسكّر بالخشب"></a>
+</p>
+
+- **سبع ليالي وأربع نهايات:** والنهاية تنبني من قراراتك.
+- **بالليل:** تناظر من العين السحرية وتسأل، ثم تدخّله أو ترده.
+- **بالنهار:** الأخبار تعطيك علامة جديدة، وتفحص ضيوفك بطاقة محدودة. والعلامة تلميح، مو دليل.
+- **رعب هادي:** بدون لقطات مفاجئة ولا أصوات عالية فجأة.
+- **الشقة:** غرف مبنية بـ Blender، ولونها يتغير من الصبح لين الليل.
+- **الإلهام:** لعبة No, I'm not a Human، بس القصة والشخصيات والرسم خاصة فيها.
+
+**[العبها من الكمبيوتر](https://worn-faces.vercel.app)** · [تفاصيلها وكودها](https://github.com/Abdullah-z3tr/worn-faces)
 
 ### [لا تفتح](https://github.com/Abdullah-z3tr/la-taftah)
 
