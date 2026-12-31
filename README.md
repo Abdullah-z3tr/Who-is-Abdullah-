@@ -5,7 +5,7 @@
 <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="images/cover-phone.png">
 <source media="(prefers-reduced-motion: reduce)" srcset="images/cover.png">
 <source media="(max-width: 640px)" srcset="images/cover-phone.webp">
-<img src="images/cover.webp" width="100%" alt="عبدالله الخنبشي: مواقع تفاعلية، ومقاطع موشن، وألعاب. ومعها لقطات من جدولة ولا تفتح ومقطع لا للفساد">
+<img src="images/cover.webp" width="100%" alt="عبدالله الخنبشي: مواقع تفاعلية، ومقاطع موشن، وألعاب. ومعها لقطات من جدولة ولا تفتح ونصل الملح ووجوه مستعارة ومقطع لا للفساد">
 </picture>
 </p>
 
